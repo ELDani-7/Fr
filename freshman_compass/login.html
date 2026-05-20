@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+  <title>Login</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="login.css">
+
+</head>
+
+<body>
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+
+  <div class="login-box text-center">
+
+    <img src="img/IMG-20260417-WA0021.jpg" alt="logo">
+
+    <!-- FORMULARIO -->
+    <form action="php/login.php" method="POST">
+
+      <!-- EMAIL -->
+      <input type="email"
+      name="email"
+      class="form-control mb-3"
+      placeholder="Email"
+      required>
+
+      <!-- PASSWORD -->
+      <input type="password"
+      name="password"
+      class="form-control mb-3"
+      placeholder="Password"
+      required>
+
+      <!-- BOTÓN -->
+      <button type="submit"
+      class="btn btn-login w-100 mb-3">
+
+        LOGIN
+
+      </button>
+
+    </form>
+
+    <p>Or login with</p>
+
+    <div>
+
+      <button class="social-btn">
+        Outlook
+      </button>
+
+      <button class="social-btn">
+        Gmail
+      </button>
+
+    </div>
+
+    <div class="links mt-3">
+
+      <a href="signup.html">
+        Create account
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
